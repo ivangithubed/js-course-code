@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-2-2.html</title>
+  </head>
+  <body>
+    <h1>Каталог товарів</h1>
+    <ul id="catalog">
+      <li class="product" data-id="1">Ноутбук</li>
+      <li class="product" data-id="2">Мишка</li>
+      <li class="product" data-id="3">Кабель</li>
+    </ul>
+    <button id="addButton">Додати</button>
+    <script>
+      const products = document.querySelectorAll(".product");
+      const productList = Array.from(products);
+      console.log(products.length);
+      console.log(Array.isArray(products));
+      console.log(typeof products.map);
+      console.log(productList.map((p) => p.textContent));
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 2. Пошук елементів
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  3
+  false
+  undefined
+  ["Ноутбук", "Мишка", "Кабель"]
+-->

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-3-3.html</title>
+  </head>
+  <body>
+    <ul id="catalog"><li id="mouse" class="product" data-product-id="2">Мишка</li></ul>
+    <script>
+      const mouse = document.getElementById("mouse");
+      mouse.style.backgroundColor = "gold";
+      console.log(mouse.getAttribute("style"));
+      console.log(mouse.dataset.productId);
+      console.log(typeof mouse.dataset.productId);
+      mouse.dataset.inStock = true;
+      console.log(mouse.getAttribute("data-in-stock"));
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 3. Вміст, класи та атрибути
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  background-color: gold;
+  2
+  string
+  true
+-->

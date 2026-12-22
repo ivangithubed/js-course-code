@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-6-6.html</title>
+  </head>
+  <body>
+    <div id="card"><input id="couponCode"></div>
+    <script>
+      const card = document.getElementById("card");
+      card.addEventListener("focus", () => {
+        console.log("focus");
+      });
+      card.addEventListener("focusin", () => {
+        console.log("focusin");
+      });
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 6. Спливання та делегування
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+Що зробити на сторінці:
+  1. поставте фокус на #couponCode (клавішею Tab або клацанням)
+
+  Очікуваний вивід у консолі:
+  focusin
+-->

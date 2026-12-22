@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-1-2.html</title>
+  </head>
+  <body>
+    <h1>Каталог товарів</h1>
+    <ul id="catalog">
+      <li class="product" data-id="1">Ноутбук</li>
+      <li class="product" data-id="2">Мишка</li>
+      <li class="product" data-id="3">Кабель</li>
+    </ul>
+    <button id="addButton">Додати</button>
+    <script>
+      const catalogList = document.getElementById("catalog");
+      const mouse = catalogList.children[1];
+      console.log(mouse.textContent);
+      console.log(mouse.parentElement.id);
+      console.log(mouse.nextElementSibling.textContent);
+      console.log(mouse.previousElementSibling.textContent);
+      console.log(mouse.nextElementSibling.nextElementSibling);
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 1. Дерево DOM
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  Мишка
+  catalog
+  Кабель
+  Ноутбук
+  null
+-->

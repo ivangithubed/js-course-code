@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-3-1.html</title>
+  </head>
+  <body>
+    <p id="comment"></p>
+    <script>
+      const comment = document.getElementById("comment");
+      const userText = "<b>Чудово!</b>";
+      comment.textContent = userText;
+      console.log(comment.children.length);
+      console.log(comment.innerHTML);
+      comment.innerHTML = userText;
+      console.log(comment.children.length);
+      console.log(comment.textContent);
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 3. Вміст, класи та атрибути
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  0
+  &lt;b&gt;Чудово!&lt;/b&gt;
+  1
+  Чудово!
+-->

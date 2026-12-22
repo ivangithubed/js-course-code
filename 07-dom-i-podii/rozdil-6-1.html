@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-6-1.html</title>
+  </head>
+  <body>
+    <div class="card" id="card"><button class="buy" id="buy">Купити</button></div>
+    <script>
+      const card = document.getElementById("card");
+      const buy = document.getElementById("buy");
+      buy.addEventListener("click", (event) => {
+        console.log("кнопка", event.currentTarget.id);
+      });
+      card.addEventListener("click", (event) => {
+        console.log("картка", event.currentTarget.id);
+        console.log("ціль", event.target.id);
+      });
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 6. Спливання та делегування
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+Що зробити на сторінці:
+  1. клацніть елемент #buy
+
+  Очікуваний вивід у консолі:
+  кнопка buy
+  картка card
+  ціль buy
+-->

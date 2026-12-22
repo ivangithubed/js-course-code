@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-4-3.html</title>
+  </head>
+  <body>
+    <h1>Каталог товарів</h1>
+    <ul id="catalog">
+      <li class="product" data-id="1">Ноутбук</li>
+      <li class="product" data-id="2">Мишка</li>
+      <li class="product" data-id="3">Кабель</li>
+    </ul>
+    <button id="addButton">Додати</button>
+    <script>
+      const catalogList = document.getElementById("catalog");
+      const sale = document.createElement("li");
+      sale.textContent = "Акція";
+      catalogList.prepend(sale);
+      catalogList.children[1].remove();
+      const soldOut = document.createElement("li");
+      soldOut.textContent = "Розпродано";
+      catalogList.lastElementChild.replaceWith(soldOut);
+      const rows = [...catalogList.children];
+      console.log(rows.map((li) => li.textContent));
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 4. Створення та видалення елементів
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  ["Акція", "Мишка", "Розпродано"]
+-->

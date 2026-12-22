@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-6-5.html</title>
+  </head>
+  <body>
+    <h1>Каталог товарів</h1>
+    <ul id="catalog">
+      <li class="product" data-id="1">Ноутбук</li>
+      <li class="product" data-id="2">Мишка</li>
+      <li class="product" data-id="3">Кабель</li>
+    </ul>
+    <button id="addButton">Додати</button>
+    <script>
+      const catalogList = document.getElementById("catalog");
+      const addButton = document.getElementById("addButton");
+      catalogList.addEventListener("click", (event) => {
+        const product = event.target.closest("li");
+        console.log(product?.dataset.id);
+      });
+      addButton.addEventListener("click", () => {
+        const item = document.createElement("li");
+        item.dataset.id = 4;
+        item.textContent = "Клавіатура";
+        catalogList.append(item);
+      });
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 6. Спливання та делегування
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+Що зробити на сторінці:
+  1. клацніть елемент #addButton
+  2. клацніть елемент li:nth-child(4)
+  3. клацніть елемент li:nth-child(1)
+
+  Очікуваний вивід у консолі:
+  4
+  1
+-->

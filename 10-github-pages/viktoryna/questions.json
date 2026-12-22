@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "text": "Що поверне typeof null?",
+    "options": ["null", "object", "undefined", "number"],
+    "correctIndex": 1
+  },
+  {
+    "id": 2,
+    "text": "Що виведе console.log(0.1 + 0.2 === 0.3)?",
+    "options": ["true", "NaN", "false"],
+    "correctIndex": 2
+  },
+  {
+    "id": 3,
+    "text": "Який метод масиву залишає лише елементи, що пройшли перевірку?",
+    "options": ["map", "reduce", "forEach", "filter"],
+    "correctIndex": 3
+  },
+  {
+    "id": 4,
+    "text": "Що виведе console.log([1, 2, 3].reduce((sum, n) => sum + n, 0))?",
+    "options": ["6", "123", "0", "NaN"],
+    "correctIndex": 0
+  },
+  {
+    "id": 5,
+    "text": "Що повертає виклик fetch(url)?",
+    "options": ["Response", "проміс", "масив", "JSON"],
+    "correctIndex": 1
+  }
+]

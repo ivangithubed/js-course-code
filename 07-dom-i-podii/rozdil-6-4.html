@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-6-4.html</title>
+  </head>
+  <body>
+    <ul id="catalog">
+      <li class="product" data-id="1">Ноутбук <b>1200</b></li>
+      <li class="product" data-id="2">Мишка <b>40</b></li>
+      <li class="product" data-id="3">Кабель <b>8</b></li>
+    </ul>
+    <script>
+      const catalogList = document.getElementById("catalog");
+      catalogList.addEventListener("click", (event) => {
+        const product = event.target.closest(".product");
+        if (!product) return;
+        console.log(product.dataset.id, product.textContent);
+      });
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 6. Спливання та делегування
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+Що зробити на сторінці:
+  1. клацніть елемент li:nth-child(1) b
+  2. клацніть елемент li:nth-child(3)
+
+  Очікуваний вивід у консолі:
+  1 Ноутбук 1200
+  3 Кабель 8
+-->

@@ -1,0 +1,10 @@
+#app, #result {
+  max-width: 640px;
+  margin: 40px auto;
+}
+#options button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-4-4.html</title>
+  </head>
+  <body>
+    <ul id="catalog"><li id="mouse" class="product">Мишка</li></ul>
+    <script>
+      const mouse = document.getElementById("mouse");
+      const deep = mouse.cloneNode(true);
+      const shallow = mouse.cloneNode(false);
+      console.log(deep.textContent);
+      console.log(shallow.textContent === "");
+      console.log(deep.isConnected);
+      console.log(deep.id === mouse.id);
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 4. Створення та видалення елементів
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  Мишка
+  true
+  false
+  true
+-->

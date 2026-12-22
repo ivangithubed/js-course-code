@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-5-7.html</title>
+  </head>
+  <body>
+    <form id="orderForm">
+      <input name="customerName" value="Ірина">
+      <button>Замовити</button>
+    </form>
+    <script>
+      const orderForm = document.getElementById("orderForm");
+      orderForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const name = orderForm.elements.customerName.value;
+        console.log("Замовлення від", name);
+        console.log(event.defaultPrevented);
+      });
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 5. Події та addEventListener
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+Що зробити на сторінці:
+  1. клацніть елемент button
+
+  Очікуваний вивід у консолі:
+  Замовлення від Ірина
+  true
+-->

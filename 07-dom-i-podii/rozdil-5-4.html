@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-5-4.html</title>
+  </head>
+  <body>
+    <h1>Каталог товарів</h1>
+    <ul id="catalog">
+      <li class="product" data-id="1">Ноутбук</li>
+      <li class="product" data-id="2">Мишка</li>
+      <li class="product" data-id="3">Кабель</li>
+    </ul>
+    <button id="addButton">Додати</button>
+    <script>
+      const addButton = document.getElementById("addButton");
+      addButton.onclick = () => console.log("перший");
+      addButton.onclick = () => console.log("другий");
+      addButton.addEventListener("click", () => {
+        console.log("третій");
+      });
+      addButton.addEventListener("click", () => {
+        console.log("четвертий");
+      });
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 5. Події та addEventListener
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+Що зробити на сторінці:
+  1. клацніть елемент #addButton
+
+  Очікуваний вивід у консолі:
+  другий
+  третій
+  четвертий
+-->

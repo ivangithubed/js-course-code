@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-7-2.html</title>
+  </head>
+  <body>
+
+    <script>
+      const cart = { productId: 2, quantity: 1 };
+      localStorage.setItem("cart", cart);
+      console.log(localStorage.getItem("cart"));
+      localStorage.setItem("cart", JSON.stringify(cart));
+      console.log(localStorage.getItem("cart"));
+      const saved = JSON.parse(localStorage.getItem("cart"));
+      console.log(saved.quantity);
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 7. localStorage та JSON
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  [object Object]
+  {"productId":2,"quantity":1}
+  1
+-->

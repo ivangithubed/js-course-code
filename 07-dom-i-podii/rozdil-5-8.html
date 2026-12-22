@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-5-8.html</title>
+  </head>
+  <body>
+    <p>Натисніть клавішу</p>
+    <script>
+      document.addEventListener("keydown", (event) => {
+        console.log(event.key, event.code);
+      });
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 5. Події та addEventListener
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+Що зробити на сторінці:
+  1. натисніть клавішу a
+  2. натисніть клавішу Enter
+  3. натисніть клавішу Escape
+
+  Очікуваний вивід у консолі:
+  a KeyA
+  Enter Enter
+  Escape Escape
+-->

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-4-2.html</title>
+  </head>
+  <body>
+    <h1>Каталог товарів</h1>
+    <ul id="catalog">
+      <li class="product" data-id="1">Ноутбук</li>
+      <li class="product" data-id="2">Мишка</li>
+      <li class="product" data-id="3">Кабель</li>
+    </ul>
+    <button id="addButton">Додати</button>
+    <script>
+      const productCatalog = [
+        { id: 1, title: "Ноутбук" },
+        { id: 2, title: "Мишка" },
+      ];
+      const catalogList = document.getElementById("catalog");
+      const items = productCatalog.map((product) => {
+        const item = document.createElement("li");
+        item.textContent = product.title;
+        item.dataset.id = product.id;
+        return item;
+      });
+      catalogList.replaceChildren(...items);
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 4. Створення та видалення елементів
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+-->

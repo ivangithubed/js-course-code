@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-3-4.html</title>
+  </head>
+  <body>
+    <a id="cartLink" href="/cart">Кошик</a>
+    <input id="search" value="ноутбук">
+    <script>
+      const link = document.getElementById("cartLink");
+      const search = document.getElementById("search");
+      console.log(link.getAttribute("href"));
+      console.log(link.getAttribute("href") === link.href);
+      search.value = "мишка";
+      console.log(search.getAttribute("value"));
+      console.log(search.value);
+      search.setAttribute("value", "кабель");
+      console.log(search.value);
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 3. Вміст, класи та атрибути
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  /cart
+  false
+  ноутбук
+  мишка
+  мишка
+-->

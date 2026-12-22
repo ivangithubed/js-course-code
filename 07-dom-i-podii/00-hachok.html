@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: 00-hachok.html</title>
+  </head>
+  <body>
+    <div class="card"><button class="buy">Купити</button></div>
+    <script>
+      const card = document.querySelector(".card");
+      const buy = document.querySelector(".buy");
+      card.onclick = () => console.log("картка");
+      buy.onclick = () => console.log("кнопка");
+      buy.click();
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Гачок (початок уроку)
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  кнопка
+  картка
+-->

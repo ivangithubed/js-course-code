@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 4: rozdil-7-1.html</title>
+  </head>
+  <body>
+    <script>
+      const storeName = "Книгарня";
+      var apiBaseUrl = "https://shop.example/api";
+
+      function showStoreName() {
+        console.log(storeName);
+      }
+
+      console.log(typeof globalThis.showStoreName);
+      console.log(globalThis.apiBaseUrl);
+      console.log(globalThis.storeName);
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 4. Функції та область видимості
+Розділ 7. Область видимості: скрипт, функція, блок
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  function
+  https://shop.example/api
+  undefined
+-->

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Урок 7: rozdil-7-1.html</title>
+  </head>
+  <body>
+
+    <script>
+      localStorage.setItem("cartCount", 3);
+      const count = localStorage.getItem("cartCount");
+      console.log(count);
+      console.log(typeof count);
+      console.log(localStorage.getItem("coupon"));
+      localStorage.removeItem("cartCount");
+      console.log(localStorage.length);
+    </script>
+  </body>
+</html>
+
+<!--
+Урок 7. JavaScript у браузері: DOM і події
+Розділ 7. localStorage та JSON
+Відкрийте цей файл у браузері й відкрийте консоль (F12 → Console).
+
+  Очікуваний вивід у консолі:
+  3
+  string
+  null
+  0
+-->
